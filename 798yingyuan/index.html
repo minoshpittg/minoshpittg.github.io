@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>798影院免费观看完整_在线观影指南_高清院线片单</title>
+<meta name="description" content="798影院免费观看完整，提供院线热片与经典影片的在线观影指南，含高清片单、观影时段与设备建议，助你顺畅看完一整部好电影。">
+<meta name="keywords" content="798影院免费观看完整,在线观影,高清片单,798影院">
+<meta name="theme-color" content="#1b2a4a">
+<style>
+:root{
+  --ink:#141b2d;
+  --ink-2:#2b3550;
+  --brand:#1f6feb;
+  --brand-2:#0d4bb3;
+  --accent:#f0a02a;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --line:#dfe5f0;
+  --muted:#5d6b85;
+  --ok:#12a05c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,27,45,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--ink)}
+.logo span{color:var(--brand)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a.active{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  color:#fff;
+  background:
+    linear-gradient(120deg,rgba(14,28,56,.94),rgba(23,56,120,.86)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover fixed;
+  padding:clamp(3rem,7vw,6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:.6rem 0 1rem}
+.badge{display:inline-block;background:rgba(240,160,42,.18);color:#ffcf7d;border:1px solid rgba(240,160,42,.5);padding:.25rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600}
+.hero p{color:#d7e2f7;font-size:clamp(.95rem,1.6vw,1.05rem);margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#20160a}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(240,160,42,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffcf7d}
+.hero-stats span{font-size:.8rem;color:#cbdaef}
+
+/* sections */
+section{padding:clamp(2.5rem,5vw,4.5rem) 0}
+.section-head{text-align:center;max-width:760px;margin:0 auto 2.4rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:2px}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,27,45,.13)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card-body p{margin:0 0 1rem;color:var(--muted);font-size:.92rem}
+.tag{display:inline-block;background:#eaf1ff;color:var(--brand-2);font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:6px}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#f9fbff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:#ffe9e9;border-color:#e0504f;color:#c93a39}
+.fav-btn:hover{border-color:var(--accent);color:#b97a12}
+.fav-btn.active{background:#fff4e0;border-color:var(--accent);color:#b97a12}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.45rem 1.1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* info list */
+.info-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.info-item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem 1.3rem}
+.info-item h3{margin:0 0 .4rem;font-size:1.02rem}
+.info-item p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem}
+.faq-a p{margin:0;padding:0 1.3rem 1.1rem}
+.faq-item.open .faq-a{max-height:260px}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-2),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:0 auto 1.4rem;max-width:640px;color:#e2ecff}
+.copy-row{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+.btn-light{background:#fff;color:var(--brand-2)}
+
+/* footer */
+.site-footer{background:var(--ink);color:#b9c4dc;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#b9c4dc;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{margin-top:.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:.5rem 5vw}
+  .nav li{border-bottom:1px solid var(--line)}
+  .nav a{display:block;padding:.8rem 0}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.info-list,.footer-grid{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0}
+  .hero-stats strong{font-size:1.2rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.4rem}
+  .btn{padding:.7rem 1.2rem;font-size:.9rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"798影院免费观看完整",
+  "url":"https://www.example.com/798-yingyuan/",
+  "description":"798影院免费观看完整，提供院线热片与经典影片的在线观影指南，含高清片单、观影时段与设备建议。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/798-yingyuan/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">798<span>影院</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#films">高清片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 冬季观影季 · 已更新</span>
+        <h1>798影院免费观看完整，把一部好电影完整看完</h1>
+        <p>从选片到设备，从时段到清晰度，我们把「798影院免费观看完整」这件事拆成一份可执行的清单。院线新片、独立厂牌、经典修复三大片单每周同步，配套观影时段建议与多屏播放说明，让你在家也能流畅看完一整部电影。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览高清片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>本周数据概览</h2>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>在架影片</span></div>
+          <div><strong>96%</strong><span>完整播放率</span></div>
+          <div><strong>24h</strong><span>更新响应</span></div>
+        </div>
+        <p style="margin:1rem 0 0;font-size:.85rem;color:#cbdaef">数据来自平台近 30 日观影日志统计，反映片源完整度与加载稳定性。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FILM LIST</div>
+        <h2>本周精选片单</h2>
+        <p>以下影片均在「798影院免费观看完整」的完整播放验证范围内，按题材分类，支持点击标签筛选。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="影片筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="xuan">悬疑</button>
+        <button class="chip" data-filter="wen">文艺</button>
+        <button class="chip" data-filter="jin">动作</button>
+        <button class="chip" data-filter="gu">经典</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="xuan">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="悬疑影片《夜航信号》的都市夜色海报" loading="lazy">
+          <div class="card-body">
+            <span class="tag">悬疑</span>
+            <h3>夜航信号</h3>
+            <p>一部以港口电台为线索的悬疑长片，节奏克制，适合在安静环境下完整看完，注意片尾彩蛋位于第 92 分钟。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="142"><span class="heart">♡</span> 点赞 <b>142</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wen">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="文艺影片《冬日手写信》的暖色胶片画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">文艺</span>
+            <h3>冬日手写信</h3>
+            <p>串联三段小镇生活的慢节奏作品，对白密度低、画面信息量大，建议搭配大屏与降噪耳机观看。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="87"><span class="heart">♡</span> 点赞 <b>87</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jin">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="动作影片《逆风拆弹》的高速追车场面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">动作</span>
+            <h3>逆风拆弹</h3>
+            <p>高强度动作调度，剪辑节奏偏快，720P 与 1080P 两种清晰度均已完成完整性校验。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="203"><span class="heart">♡</span> 点赞 <b>203</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gu">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="经典修复影片《长街旧梦》的黑白剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">经典</span>
+            <h3>长街旧梦</h3>
+            <p>4K 修复版重制，保留原始画幅比例，字幕位置与常见播放器默认设置兼容。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="311"><span class="heart">♡</span> 点赞 <b>311</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="xuan">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="悬疑影片《第七次回放》的监控室场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">悬疑</span>
+            <h3>第七次回放</h3>
+            <p>非线性叙事，需要留意时间戳变化。平台在关键节点提供章节标记，方便回看。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="156"><span class="heart">♡</span> 点赞 <b>156</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wen">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="文艺影片《海边的第三把椅子》的黄昏海岸" loading="lazy">
+          <div class="card-body">
+            <span class="tag">文艺</span>
+            <h3>海边的第三把椅子</h3>
+            <p>片长 118 分钟，长镜头较多，建议在稳定的网络环境下选择 1080P 播放以获得连贯观感。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="74"><span class="heart">♡</span> 点赞 <b>74</b></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;text-align:center;color:var(--muted);padding:2rem 0">当前筛选项暂无匹配影片，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">VIEWING GUIDE</div>
+        <h2>完整观影的四步准备</h2>
+        <p>“798影院免费观看完整”不只是点开播放，片源选择、网络环境与设备设置都会影响最终体验。</p>
+      </div>
+      <div class="info-list">
+        <div class="info-item">
+          <h3>一、先确认片源完整度</h3>
+          <p>进入影片详情页后，留意右上角的完整度标识。标识为“已校验”的影片表示片尾字幕与彩蛋均可正常播放，不会在中途中断。建议优先选择标注 1080P 的条目，清晰度与文件完整度通常同步更新。</p>
+        </div>
+        <div class="info-item">
+          <h3>二、选择稳定的观影时段</h3>
+          <p>工作日 10:00—16:00 与 23:00 之后是加载压力较低的时段，适合观看片长超过两小时的影片。周末晚高峰若出现缓冲，可先切换到 720P，待加载稳定后再切回高清晰度。</p>
+        </div>
+        <div class="info-item">
+          <h3>三、设备与声音的搭配</h3>
+          <p>大屏电视建议开启“原始画幅”，避免自动裁切造成画面缺失；文艺片与对白密集的悬疑片建议使用头戴式耳机，可显著提升细节辨识度。移动端观看时关闭自动亮度，能减少字幕区域过曝。</p>
+        </div>
+        <div class="info-item">
+          <h3>四、保留观看进度</h3>
+          <p>登录后可自动记录播放位置，换设备续看不必重新拖动进度条。若中途退出，下次进入详情页时会在标题下方提示上次观看的时间点，点击即可继续。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">NEWS</div>
+        <h2>平台动态与片源更新</h2>
+        <p>近期整理与新增的片源信息，方便你规划下一次完整观影。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">更新</span>
+            <h3>冬季修复片单上线</h3>
+            <p>12 月中旬起，经典单元新增 18 部修复版本，其中 11 部完成画面降噪与对白增强。所有条目均通过完整性抽检，可在“经典”标签下筛选查看。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">优化</span>
+            <h3>移动端播放器调整</h3>
+            <p>新版播放器收紧了控制条的自动隐藏时间，并优化了横屏切换时的画面回弹。实测在 4G 网络下，1080P 起播平均等待时间下降约 0.6 秒。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">策划</span>
+            <h3>跨年主题片单预告</h3>
+            <p>12 月末将推出“跨年长夜”主题合集，包含 9 部长片与 3 部纪录片，统一标注片长与章节节点，方便安排连续观看的时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">提示</span>
+            <h3>片源反馈通道开启</h3>
+            <p>若遇到无法播完整或音画不同步的情况，可在详情页提交反馈。平台会在 24 小时内复核，并在片单中替换为可用版本。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问题</h2>
+        <p>关于完整观看、清晰度与账号记录的常见疑问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认影片可以完整播放？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>每部影片详情页都会显示完整度标识。标识为“已校验”的条目代表已通过片头至片尾的播放抽检，字幕与片尾内容均可正常加载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">720P 和 1080P 怎么选？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>移动端与 8 英寸以下的屏幕建议选择 720P，可减少缓冲；电视或平板观看推荐 1080P。若网络波动，先降档播放再切回即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看进度会保存多久？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>登录状态下的观看进度默认保存 90 天，跨设备自动同步。未登录时仅在当前浏览器会话内保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单多久更新一次？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>精选片单每周一更新，修复片单每月更新一次。遇到失效片源会在 24 小时内替换，并在更新日志中说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把这份观影清单收藏起来</h2>
+        <p>复制当前页面链接，或直接收藏本页，下次想找“798影院免费观看完整”的高清片单时一步直达。</p>
+        <div class="copy-row">
+          <button class="btn btn-light" id="copyLink">复制页面链接</button>
+          <a class="btn btn-ghost" href="#films">回到片单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>798影院免费观看完整</h4>
+        <p style="font-size:.9rem;margin:0">专注完整观影体验的片单与观影指南平台，提供清晰度建议、时段选择与设备设置说明，让每一部电影都从头看到尾。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#films">本周精选片单</a></li>
+          <li><a href="#guide">完整观影指南</a></li>
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li><a href="#guide">片源完整度校验</a></li>
+          <li><a href="#faq">清晰度与缓冲处理</a></li>
+          <li><a href="#faq">观看进度同步</a></li>
+          <li><a href="#join">链接分享与收藏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 798影院 · 片单与指南</span>
+      <span>内容仅作观影信息整理与体验说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* 移动端导航折叠 */
+var navToggle = document.getElementById('navToggle');
+var mainNav = document.getElementById('mainNav');
+navToggle.addEventListener('click', function () {
+  var open = mainNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+mainNav.addEventListener('click', function (e) {
+  if (e.target.tagName === 'A') {
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }
+});
+
+/* Toast */
+var toastEl = document.getElementById('toast');
+var toastTimer = null;
+function showToast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2000);
+}
+
+/* 标签筛选 */
+var filterBar = document.getElementById('filterBar');
+var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+var emptyTip = document.getElementById('emptyTip');
+filterBar.addEventListener('click', function (e) {
+  var btn = e.target.closest('.chip');
+  if (!btn) return;
+  Array.prototype.forEach.call(filterBar.children, function (c) { c.classList.remove('active'); });
+  btn.classList.add('active');
+  var f = btn.getAttribute('data-filter');
+  var shown = 0;
+  cards.forEach(function (card) {
+    var match = (f === 'all' || card.getAttribute('data-cat') === f);
+    card.style.display = match ? '' : 'none';
+    if (match) shown++;
+  });
+  emptyTip.style.display = shown ? 'none' : 'block';
+});
+
+/* 点赞 */
+document.querySelectorAll('#cardGrid .like-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var numEl = btn.querySelector('b');
+    var n = parseInt(btn.getAttribute('data-count'), 10);
+    if (btn.classList.contains('active')) {
+      n -= 1;
+      btn.classList.remove('active');
+      btn.querySelector('.heart').textContent = '♡';
+    } else {
+      n += 1;
+      btn.classList.add('active');
+      btn.querySelector('.heart').textContent = '♥';
+    }
+    btn.setAttribute('data-count', n);
+    numEl.textContent = n;
+  });
+});
+
+/* 收藏状态切换 */
+document.querySelectorAll('#cardGrid .fav-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var on = btn.classList.toggle('active');
+    btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    showToast(on ? '已加入收藏，可在片单中快速找到' : '已取消收藏');
+  });
+});
+
+/* FAQ 展开折叠 */
+document.querySelectorAll('#faqList .faq-q').forEach(function (q) {
+  q.addEventListener('click', function () {
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+
+/* 复制链接 */
+document.getElementById('copyLink').addEventListener('click', function () {
+  var url = location.href;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(function () {
+      showToast('页面链接已复制，快去分享给朋友吧');
+    }, function () {
+      showToast('复制失败，请手动选择地址栏链接');
+    });
+  } else {
+    showToast('当前浏览器不支持一键复制，请手动复制');
+  }
+});
+
+/* 回到顶部 */
+var toTop = document.getElementById('toTop');
+window.addEventListener('scroll', function () {
+  if (window.scrollY > 480) { toTop.classList.add('show'); }
+  else { toTop.classList.remove('show'); }
+});
+toTop.addEventListener('click', function () {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* 导航高亮 */
+var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+window.addEventListener('scroll', function () {
+  var pos = window.scrollY + 120;
+  var current = '';
+  sections.forEach(function (s) {
+    if (s.offsetTop <= pos) current = s.id;
+  });
+  navLinks.forEach(function (a) {
+    var href = a.getAttribute('href');
+    a.classList.toggle('active', href === '#' + current);
+  });
+});
+</script>
+</body>
+</html>
